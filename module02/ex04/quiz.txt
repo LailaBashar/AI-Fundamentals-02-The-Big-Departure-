@@ -1,0 +1,45 @@
+FRACTIONS QUIZ
+
+QUESTION 1
+
+Question: What does 1/2 mean?
+
+AI's answer: It means one out of two equal parts.
+
+Check: ✅ correct
+
+QUESTION 2
+
+Question: A pizza is cut into 4 equal slices. You eat 1 slice. What fraction did you eat?
+
+AI's answer: 1/4.
+
+Check: ✅ correct
+
+QUESTION 3
+
+Question: Which fraction is bigger: 1/2 or 1/4?
+
+AI's answer: 1/4 is bigger.
+
+Check: ❌ wrong → correction: 1/2 is bigger than 1/4 because one half is more than one quarter.
+
+QUESTION 4
+
+Question: How many quarters make one whole?
+
+AI's answer: Four quarters.
+
+Check: ✅ correct
+
+QUESTION 5
+
+Question: You have 4 equal pieces of chocolate and eat 2. What fraction did you eat?
+
+AI's answer: 2/4.
+
+Check: ✅ correct
+
+WARNING
+
+An AI can be wrong, even at maths. An unchecked quiz is not a quiz, it's a trap for your child.
